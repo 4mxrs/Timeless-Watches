@@ -1,0 +1,15 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  background: rgb(185, 103, 185);
+}
+
+h1{
+            color: white;
+        word-spacing: 10px;
+        letter-spacing: 5px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 1000;
+        background-color: rgb(185, 103, 185);
+}
